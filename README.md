@@ -4,7 +4,11 @@
 
 ### ⚡ Seeking Entry-Level Technician Roles in Testing, Inspection and Technical Support
 
-[💼 LinkedIn](https://linkedin.com/in/azeezazeez) &nbsp;•&nbsp; [📧 Email](mailto:itsazeezwork@gmail.com) &nbsp;•&nbsp; 📍 Kadapa, Andhra Pradesh
+<a href="https://linkedin.com/in/azeezazeez"><img src="./linkedin.svg" width="260" alt="Connect on LinkedIn"/></a>
+&nbsp;&nbsp;
+<a href="mailto:itsazeezwork@gmail.com"><img src="./email.svg" width="260" alt="Send me an Email"/></a>
+
+📍 Kadapa, Andhra Pradesh
 
 </div>
 
@@ -28,14 +32,7 @@ I'm an Electronics and Communication Engineering graduate (2025) with academic k
 ### 🕵️ Image Forgery Detection using DCT and DWT
 A team project that finds **copy-move forgery**, where part of an image is copied and pasted within the same image.
 
-```mermaid
-flowchart LR
-    A[Input Image] --> B[Preprocessing]
-    B --> C[DWT]
-    C --> D[DCT on Blocks]
-    D --> E[Correlation Analysis]
-    E --> F[Duplicated Regions]
-```
+<img src="./workflow.svg" width="100%" alt="Input image, preprocessing, DWT, DCT on blocks, correlation analysis, duplicated regions"/>
 
 ## 🎓 Education
 
