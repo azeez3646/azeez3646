@@ -40,7 +40,7 @@ A team project that finds **copy-move forgery**, where part of an image is copie
 
 | Qualification | Institution | Years | CGPA |
 |---|---|---|---|
-| **B.Tech, ECE** | Vaagdevi Institute of Technology and Science | 2022–2025 | 7.7/10 |
+| **B.Tech, ECE** | Vaagdevi Institute of Technology and Science | 2022–2025 | 7.4/10 |
 | **Diploma, ECE** | Government Polytechnic College, Proddatur | 2019–2022 | 6.9/10 |
 | **Matriculation** | Scholar's High School, Proddatur | 2018–2019 | 9.5/10 |
 
