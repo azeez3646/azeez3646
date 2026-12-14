@@ -22,12 +22,7 @@ I'm an Electronics and Communication Engineering graduate (2025) with academic k
 
 ## 🛠️ Skills
 
-| ⚡ Electronics | 📡 Communication | 📈 Signal Processing | 💻 Tools |
-|:---:|:---:|:---:|:---:|
-| Basic Electronics | Communication Systems | DSP | MATLAB |
-| Analog Electronics | Signal Analysis | Fourier Transform | Image Processing Toolbox |
-| Digital Electronics | | DCT | |
-| Electronic Devices | | DWT | |
+<img src="./skills.svg" width="100%" alt="Electronics, communication, signal processing and MATLAB skills"/>
 
 ## 🔬 Featured Project
 
