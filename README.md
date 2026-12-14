@@ -10,6 +10,8 @@
 
 📍 Kadapa, Andhra Pradesh
 
+<!-- Add when ready: [📄 View My Resume](your-ECE-resume-link) -->
+
 </div>
 
 ---
@@ -33,6 +35,11 @@ I'm an Electronics and Communication Engineering graduate (2025) with academic k
 A team project that finds **copy-move forgery**, where part of an image is copied and pasted within the same image.
 
 <img src="./workflow.svg" width="100%" alt="Input image, preprocessing, DWT, DCT on blocks, correlation analysis, duplicated regions"/>
+
+<!-- Add when ready, then remove these comment marks:
+**My role:** [your part in the team project]
+[View the code and sample results](your-project-repository-link)
+-->
 
 ## 🎓 Education
 
